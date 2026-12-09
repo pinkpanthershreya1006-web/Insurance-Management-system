@@ -1,0 +1,21 @@
+# Agent Management Module
+
+## Introduction
+The Agent Management Module manages insurance agent records.
+
+## Features
+1. Add new agent details.
+2. View agent information.
+3. Update agent records.
+4. Maintain agent contact details.
+5. Manage agent information.
+
+## Agent Information
+- Agent ID
+- Agent Name
+- Mobile Number
+- Email Address
+- Address
+
+## Purpose
+This module helps maintain insurance agent information efficiently.
